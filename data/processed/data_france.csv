@@ -1,0 +1,201 @@
+Area,Energy_Flow,Item,Year,Value
+France,Energy production,Animal waste,2005,106.0
+France,Energy production,Animal waste,2006,97.0
+France,Energy production,Animal waste,2007,103.0
+France,Energy production,Animal waste,2008,121.0
+France,Energy production,Animal waste,2009,100.0
+France,Energy production,Animal waste,2010,99.0
+France,Energy production,Animal waste,2011,18.0
+France,Energy production,Animal waste,2012,19.0
+France,Energy production,Animal waste,2013,19.0
+France,Energy production,Animal waste,2014,3137.0
+France,Energy production,Animal waste,2015,2850.0
+France,Energy production,Animal waste,2016,2165.0
+France,Energy production,Animal waste,2017,2193.0
+France,Energy production,Animal waste,2018,2340.0
+France,Energy production,Animal waste,2019,2806.0
+France,Energy production,Animal waste,2020,2543.0
+France,Energy production,Animal waste,2021,2163.0
+France,Energy production,Animal waste,2022,1968.0
+France,Energy production,Animal waste,2023,1968.0
+France,Energy consumption,Animal waste,2005,106.0
+France,Energy consumption,Animal waste,2006,97.0
+France,Energy consumption,Animal waste,2007,103.0
+France,Energy consumption,Animal waste,2008,121.0
+France,Energy consumption,Animal waste,2009,100.0
+France,Energy consumption,Animal waste,2010,99.0
+France,Energy consumption,Animal waste,2011,18.0
+France,Energy consumption,Animal waste,2012,19.0
+France,Energy consumption,Animal waste,2013,19.0
+France,Energy consumption,Animal waste,2014,3137.0
+France,Energy consumption,Animal waste,2015,2850.0
+France,Energy consumption,Animal waste,2016,2165.0
+France,Energy consumption,Animal waste,2017,2193.0
+France,Energy consumption,Animal waste,2018,2340.0
+France,Energy consumption,Animal waste,2019,2806.0
+France,Energy consumption,Animal waste,2020,2543.0
+France,Energy consumption,Animal waste,2021,2163.0
+France,Energy consumption,Animal waste,2022,1968.0
+France,Energy consumption,Animal waste,2023,1968.0
+France,Energy production,Bagasse,2011,5452.0
+France,Energy production,Bagasse,2012,5633.0
+France,Energy production,Bagasse,2013,5003.0
+France,Energy production,Bagasse,2014,5801.0
+France,Energy production,Bagasse,2015,6096.0
+France,Energy production,Bagasse,2016,6374.0
+France,Energy production,Bagasse,2017,6156.0
+France,Energy production,Bagasse,2018,5835.0
+France,Energy production,Bagasse,2019,6262.0
+France,Energy production,Bagasse,2020,6457.0
+France,Energy production,Bagasse,2021,4876.0
+France,Energy production,Bagasse,2022,7130.0
+France,Energy production,Bagasse,2023,7130.0
+France,Energy consumption,Bagasse,2011,0.0
+France,Energy consumption,Bagasse,2012,0.0
+France,Energy consumption,Bagasse,2013,2551.0
+France,Energy consumption,Bagasse,2014,3816.0
+France,Energy consumption,Bagasse,2015,2985.0
+France,Energy consumption,Bagasse,2016,2948.0
+France,Energy consumption,Bagasse,2017,4109.571
+France,Energy consumption,Bagasse,2018,1339.715
+France,Energy consumption,Bagasse,2019,731.239
+France,Energy consumption,Bagasse,2020,286.336
+France,Energy consumption,Bagasse,2021,0.0
+France,Energy consumption,Bagasse,2022,0.0
+France,Energy consumption,Bagasse,2023,0.0
+France,Energy production,Biogases,1990,3035.0
+France,Energy production,Biogases,1991,3024.0
+France,Energy production,Biogases,1992,3087.0
+France,Energy production,Biogases,1993,3296.0
+France,Energy production,Biogases,1994,3416.0
+France,Energy production,Biogases,1995,3431.0
+France,Energy production,Biogases,1996,3483.0
+France,Energy production,Biogases,1997,3623.0
+France,Energy production,Biogases,1998,3581.0
+France,Energy production,Biogases,1999,4492.0
+France,Energy production,Biogases,2000,6248.0
+France,Energy production,Biogases,2001,6884.0
+France,Energy production,Biogases,2002,8379.0
+France,Energy production,Biogases,2003,8603.0
+France,Energy production,Biogases,2004,9191.0
+France,Energy production,Biogases,2005,10163.0
+France,Energy production,Biogases,2006,11289.0
+France,Energy production,Biogases,2007,11795.0
+France,Energy production,Biogases,2008,12945.0
+France,Energy production,Biogases,2009,16232.0
+France,Energy production,Biogases,2010,18389.0
+France,Energy production,Biogases,2011,18684.0
+France,Energy production,Biogases,2012,21024.0
+France,Energy production,Biogases,2013,24014.0
+France,Energy production,Biogases,2014,25466.0
+France,Energy production,Biogases,2015,28803.0
+France,Energy production,Biogases,2016,31415.0
+France,Energy production,Biogases,2017,33702.146
+France,Energy production,Biogases,2018,36617.626
+France,Energy production,Biogases,2019,40721.977
+France,Energy production,Biogases,2020,45642.028
+France,Energy production,Biogases,2021,57647.573
+France,Energy production,Biogases,2022,68746.856
+France,Energy production,Biogases,2023,75131.007
+France,Energy consumption,Biogases,1990,2323.0
+France,Energy consumption,Biogases,1991,2321.0
+France,Energy consumption,Biogases,1992,2378.0
+France,Energy consumption,Biogases,1993,2574.0
+France,Energy consumption,Biogases,1994,2615.0
+France,Energy consumption,Biogases,1995,2633.0
+France,Energy consumption,Biogases,1996,2689.0
+France,Energy consumption,Biogases,1997,2821.0
+France,Energy consumption,Biogases,1998,2795.0
+France,Energy consumption,Biogases,1999,2911.0
+France,Energy consumption,Biogases,2000,3414.0
+France,Energy consumption,Biogases,2001,3435.0
+France,Energy consumption,Biogases,2002,3705.0
+France,Energy consumption,Biogases,2003,3679.0
+France,Energy consumption,Biogases,2004,3682.0
+France,Energy consumption,Biogases,2005,2131.0
+France,Energy consumption,Biogases,2006,2408.0
+France,Energy consumption,Biogases,2007,2444.0
+France,Energy consumption,Biogases,2008,2364.0
+France,Energy consumption,Biogases,2009,2385.0
+France,Energy consumption,Biogases,2010,2541.0
+France,Energy consumption,Biogases,2011,2063.0
+France,Energy consumption,Biogases,2012,2823.0
+France,Energy consumption,Biogases,2013,3280.0
+France,Energy consumption,Biogases,2014,4529.0
+France,Energy consumption,Biogases,2015,5004.0
+France,Energy consumption,Biogases,2016,6492.0
+France,Energy consumption,Biogases,2017,7861.392
+France,Energy consumption,Biogases,2018,8328.546
+France,Energy consumption,Biogases,2019,9009.949
+France,Energy consumption,Biogases,2020,9741.957
+France,Energy consumption,Biogases,2021,11028.695
+France,Energy consumption,Biogases,2022,14200.478
+France,Energy consumption,Biogases,2023,8960.904
+France,Energy production,Other vegetal material and residues,1990,3745.0
+France,Energy production,Other vegetal material and residues,1991,4214.0
+France,Energy production,Other vegetal material and residues,1992,4080.0
+France,Energy production,Other vegetal material and residues,1993,4253.0
+France,Energy production,Other vegetal material and residues,1994,4070.0
+France,Energy production,Other vegetal material and residues,1995,4286.0
+France,Energy production,Other vegetal material and residues,1996,4517.0
+France,Energy production,Other vegetal material and residues,1997,4310.0
+France,Energy production,Other vegetal material and residues,1998,4483.0
+France,Energy production,Other vegetal material and residues,1999,4339.0
+France,Energy production,Other vegetal material and residues,2000,4200.0
+France,Energy production,Other vegetal material and residues,2001,4277.0
+France,Energy production,Other vegetal material and residues,2002,4277.0
+France,Energy production,Other vegetal material and residues,2003,4757.0
+France,Energy production,Other vegetal material and residues,2004,4997.0
+France,Energy production,Other vegetal material and residues,2005,11746.0
+France,Energy production,Other vegetal material and residues,2006,9604.0
+France,Energy production,Other vegetal material and residues,2007,10664.0
+France,Energy production,Other vegetal material and residues,2008,10996.0
+France,Energy production,Other vegetal material and residues,2009,11886.0
+France,Energy production,Other vegetal material and residues,2010,8532.0
+France,Energy production,Other vegetal material and residues,2011,9584.0
+France,Energy production,Other vegetal material and residues,2012,12639.0
+France,Energy production,Other vegetal material and residues,2013,13461.0
+France,Energy production,Other vegetal material and residues,2014,5299.0
+France,Energy production,Other vegetal material and residues,2015,6856.0
+France,Energy production,Other vegetal material and residues,2016,5888.0
+France,Energy production,Other vegetal material and residues,2017,5944.0
+France,Energy production,Other vegetal material and residues,2018,6877.0
+France,Energy production,Other vegetal material and residues,2019,6952.0
+France,Energy production,Other vegetal material and residues,2020,8180.0
+France,Energy production,Other vegetal material and residues,2021,6914.0
+France,Energy production,Other vegetal material and residues,2022,6277.0
+France,Energy production,Other vegetal material and residues,2023,6277.0
+France,Energy consumption,Other vegetal material and residues,1990,2909.0
+France,Energy consumption,Other vegetal material and residues,1991,3584.0
+France,Energy consumption,Other vegetal material and residues,1992,2581.0
+France,Energy consumption,Other vegetal material and residues,1993,2194.0
+France,Energy consumption,Other vegetal material and residues,1994,2093.0
+France,Energy consumption,Other vegetal material and residues,1995,2714.0
+France,Energy consumption,Other vegetal material and residues,1996,2784.0
+France,Energy consumption,Other vegetal material and residues,1997,3184.0
+France,Energy consumption,Other vegetal material and residues,1998,3508.0
+France,Energy consumption,Other vegetal material and residues,1999,4091.0
+France,Energy consumption,Other vegetal material and residues,2000,4200.0
+France,Energy consumption,Other vegetal material and residues,2001,4277.0
+France,Energy consumption,Other vegetal material and residues,2002,4277.0
+France,Energy consumption,Other vegetal material and residues,2003,4757.0
+France,Energy consumption,Other vegetal material and residues,2004,4997.0
+France,Energy consumption,Other vegetal material and residues,2005,6605.0
+France,Energy consumption,Other vegetal material and residues,2006,7126.0
+France,Energy consumption,Other vegetal material and residues,2007,10664.0
+France,Energy consumption,Other vegetal material and residues,2008,10996.0
+France,Energy consumption,Other vegetal material and residues,2009,11886.0
+France,Energy consumption,Other vegetal material and residues,2010,8532.0
+France,Energy consumption,Other vegetal material and residues,2011,9584.0
+France,Energy consumption,Other vegetal material and residues,2012,12639.0
+France,Energy consumption,Other vegetal material and residues,2013,13461.0
+France,Energy consumption,Other vegetal material and residues,2014,5299.0
+France,Energy consumption,Other vegetal material and residues,2015,6856.0
+France,Energy consumption,Other vegetal material and residues,2016,5888.0
+France,Energy consumption,Other vegetal material and residues,2017,5944.0
+France,Energy consumption,Other vegetal material and residues,2018,6877.0
+France,Energy consumption,Other vegetal material and residues,2019,6952.0
+France,Energy consumption,Other vegetal material and residues,2020,8180.0
+France,Energy consumption,Other vegetal material and residues,2021,6914.0
+France,Energy consumption,Other vegetal material and residues,2022,6277.0
+France,Energy consumption,Other vegetal material and residues,2023,6277.0
