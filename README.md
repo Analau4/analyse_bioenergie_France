@@ -37,7 +37,7 @@ L’objectif est de comprendre comment évoluent les flux énergétiques dans le
 - Évolution de la production et de la consommation dans le temps
 - Analyse du surplus énergétique
 
-Toutes les visualisations sont disponibles dans le dossier <u>figures</u>.  
+Toutes les visualisations sont disponibles dans le dossier <ins>figures</ins>.  
 
 --- 
 
@@ -61,7 +61,7 @@ Toutes les visualisations sont disponibles dans le dossier <u>figures</u>.
 
 ## 📦 Requirements 
 
-Consultez le fichier <u>requirements.txt</u> pour connaître la liste complète des dépendances.
+Consultez le fichier <ins>requirements.txt</ins> pour connaître la liste complète des dépendances.
 
 ---
 
